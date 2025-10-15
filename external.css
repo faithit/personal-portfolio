@@ -28,7 +28,7 @@ main{
     padding: 20px;
 }
 #profile{
-    width: :150px;
+    width: 150px;
     height:150px;
     border-radius:50%;
 }
@@ -116,4 +116,15 @@ footer{
     color:white;
     padding:15px;
     margin-top: 20px;
+}
+/* resposive */
+@media(max-width:768px){
+    
+    nav li{
+        display: block;
+        margin: 15px 0;
+    }
+    #project-container{
+        flex-direction: column;
+    }
 }
